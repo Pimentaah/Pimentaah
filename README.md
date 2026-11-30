@@ -27,9 +27,9 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Projeto Transporte](https://github.com/SEU-USUARIO/Projeto-Transporte) | Sistema de recomendação de ônibus em São Paulo, usando a API Olho Vivo (SPTrans). Projeto acadêmico desenvolvido sozinho | Python, Jupyter, API REST |
-| [Limpeza-Utilizando-Pandas](https://github.com/SEU-USUARIO/Limpeza-Utilizando-Pandas) | Tratamento e limpeza de dados reais: valores nulos, duplicatas e padronização de colunas | Python, Pandas |
-
+| [Projeto Transporte](https://github.com/Pimentaah/Projeto-Transporte) | Sistema de recomendação de ônibus em São Paulo, usando a API Olho Vivo (SPTrans). Projeto acadêmico desenvolvido sozinho | Python, Jupyter, API REST |
+| [Limpeza-Utilizando-Pandas](https://github.com/Pimentaah/Limpeza-Utilizando-Pandas) | Tratamento e limpeza de dados reais: valores nulos, duplicatas e padronização de colunas | Python, Pandas |
+| [Radar-Vagas-Mirim] (https://github.com/Pimentaah/Radar-de-Vagas-Mirim.git) | Análise de vagas de entrada no mercado de tecnologia brasileiro | Python, Pandas, PyArrow, Jupyter Notebook, Matplotlib, Power BI, Git e GitHub
 ---
 
 ## Em estudo
